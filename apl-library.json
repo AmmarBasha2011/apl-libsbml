@@ -1,0 +1,20 @@
+{
+  "name": "libsbml",
+  "package": "python-libsbml",
+  "version": "1.0.0",
+  "title": "مكتبة libsbml — نمذجة الأنظمة البيولوجية بصيغة SBML للغة APL",
+  "description": "نمذجة الأنظمة البيولوجية بصيغة SBML. كلمات عربية للغة APL تلف حزمة libsbml.",
+  "entry": "libsbml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-libsbml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libsbml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libsbml"
+}
